@@ -21,19 +21,32 @@ To build a fully functional **user portal frontend** using React and Bootstrap 5
 - 💾 Works fully offline — **no backend required**
 
 ---
+# 🗂️ Project Folder Structure — React User Portal
+
+This document explains the complete folder and file structure of the **React User Portal** project built with **React (Vite)** and **Bootstrap 5**.  
+Each file and folder is described below for clarity and professional project presentation.
+
+---
+
+## 📁 Root Directory Overview
+
 ```
 react-user-portal/
- ┣ src/
- ┃ ┣ components/
- ┃ ┃ ┣ Login.jsx
- ┃ ┃ ┣ Register.jsx
- ┃ ┃ ┗ Account.jsx
- ┃ ┣ App.jsx
- ┃ ┣ main.jsx
- ┃ ┗ App.css
- ┣ index.html
- ┣ package.json
- ┗ vite.config.js
+├── node_modules/
+├── public/
+├── src/
+│ ├── components/
+│ │ ├── Login.jsx
+│ │ ├── Register.jsx
+│ │ └── Account.jsx
+│ ├── App.jsx
+│ ├── App.css
+│ ├── main.jsx
+│ └── assets/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 ---
 
