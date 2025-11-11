@@ -14,18 +14,18 @@ function Login() {
       (u) => u.email === email && u.password === password
     );
 
-    // ✅ If a user matches — login success
+    // If a user matches — login success
     if (matchedUser) {
       localStorage.setItem("loggedInUser", JSON.stringify(matchedUser));
       alert("Login successful!");
       navigate("/account");
     } 
-    // ❌ If no users exist at all → redirect to Register page
+    // If no users exist at all - redirect to Register page
     else if (users.length === 0) {
       alert("No users found. Please register first!");
       navigate("/register");
     } 
-    // ⚠️ If email doesn't match → also redirect to Register
+    // If email doesn't match - also redirect to Register
     else {
       alert("User not found. Please register first!");
       navigate("/register");
