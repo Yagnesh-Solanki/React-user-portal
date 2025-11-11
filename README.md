@@ -21,6 +21,7 @@ To build a fully functional **user portal frontend** using React and Bootstrap 5
 - 💾 Works fully offline — **no backend required**
 
 ---
+```
 react-user-portal/
  ┣ src/
  ┃ ┣ components/
@@ -33,7 +34,8 @@ react-user-portal/
  ┣ index.html
  ┣ package.json
  ┗ vite.config.js
-
+```
+---
 
 ## 🧠 Tech Stack
 
